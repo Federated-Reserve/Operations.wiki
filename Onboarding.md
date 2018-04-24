@@ -3,6 +3,8 @@
 </p>
 
 ***
+## General Guidelines
+TODO: General onboarding guidance, including how to use this wiki.
 
 ## Factom
 * [Factom University](https://www.factom.com/university/tracks)
