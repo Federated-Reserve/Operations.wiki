@@ -9,8 +9,8 @@ TODO: General onboarding guidance, including how to use this wiki.
 ## Factom
 * [Factom University](https://www.factom.com/university/tracks)
 * [Factom user documentation](https://docs.factom.com/#welcome)
-* [Factom Project Repo](https://github.com/FactomProject/factomd)
-* [Factom Tesnet Repo](https://github.com/FactomProject/communitytestnet)
+* [Factom Project repo](https://github.com/FactomProject/factomd)
+* [Factom Tesnet repo](https://github.com/FactomProject/communitytestnet)
 
 ## Security
 * [Securing EC2 instances](https://aws.amazon.com/answers/security/aws-securing-ec2-instances/) - AWS security best practices
