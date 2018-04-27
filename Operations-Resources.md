@@ -1,6 +1,8 @@
 ## Operations
 * [Creating an SSH keypair for EC2 instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html#Key%20Pairs%20for%20Multiple%20Users)
 * [User account management](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/managing-users.html)
+* [Cleaning up unused docker images after an update](https://lebkowski.name/docker-volumes/)
+
 
 ## Factom Community Testnet
 * [Joining the Factom community testnet](http://www.factom-testnet.com/index)
