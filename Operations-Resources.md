@@ -8,3 +8,5 @@
 * [Factom Testnet Faucet](https://faucet.factoid.org/) - Allows you to add fake credits to your testnet node wallet
 * [Factom Testnet Coinbase Testing](https://www.luciap.ca/identity-management)
 ## Factom Mainnet
+
+* [Factom Explorer](https://explorer.factom.com/chains) - Explore current Factom blockchain
