@@ -6,5 +6,5 @@
 * [Joining the Factom community testnet](http://www.factom-testnet.com/index)
 * [Factom Testnet Monitoring](http://factoid.org/) - Status of all hosts in testnet
 * [Factom Testnet Faucet](https://faucet.factoid.org/) - Allows you to add fake credits to your testnet node wallet
-
+* [Factom Testnet Coinbase Testing](https://www.luciap.ca/identity-management)
 ## Factom Mainnet
