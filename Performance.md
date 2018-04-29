@@ -1,1 +1,0 @@
-![](http://www.brendangregg.com/Perf/linux_observability_tools.png)
