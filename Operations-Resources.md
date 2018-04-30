@@ -14,3 +14,4 @@
 ## Factom Mainnet
 
 * [Factom Explorer](https://explorer.factom.com/chains) - Explore current Factom blockchain
+* [Factom Status](https://status.factom.com/) - Status of Factom mainnet
